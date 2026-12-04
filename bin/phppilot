@@ -3,5 +3,9 @@
 
 require __DIR__ . '/../vendor/autoload.php';
 
-echo "PhpPilot v0.1\n";
-echo "Commandes disponibles : chat, generate, profile\n";
+use Symfony\Component\Console\Application;
+use PhpPilot\Command\HelloCommand;
+
+$application = new Application('PhpPilot', '0.1.0');
+$application->add(new HelloCommand());
+$application->run();
