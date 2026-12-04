@@ -5,7 +5,9 @@ require __DIR__ . '/../vendor/autoload.php';
 
 use Symfony\Component\Console\Application;
 use PhpPilot\Command\HelloCommand;
+use PhpPilot\Command\ChatCommand;
 
 $application = new Application('PhpPilot', '0.1.0');
 $application->add(new HelloCommand());
+$application->add(new ChatCommand());
 $application->run();
